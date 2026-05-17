@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
+    <title id="pageTitle">Война</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/war.css">
+    <link href="https://unpkg.com/maplibre-gl@3.4.0/dist/maplibre-gl.css" rel="stylesheet"/>
+    <script src="https://unpkg.com/maplibre-gl@3.4.0/dist/maplibre-gl.js"></script>
+    <script type="module" src="js/war.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<header>
+
+    <nav class="navbar">
+        <button onclick="location.href='index.html'" class="tabs-button">← На главную</button>
+
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="#0">Предпосылки</a></li>
+                <li><a href="#6">Исходы</a></li>
+                <li><a href="#7">Участники</a></li>
+            </ul>
+        </div>
+
+        <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="search" placeholder="Поиск">
+            <ul id="suggestions" class="suggestions"></ul>
+        </div>
+    </nav>
+
+    <button id="toggleVisualization" class="visualization-button">Открыть визуализацию фронтов ⚔</button>
+
+    <div id="visualizationPanel" class="visualization-panel">
+        <div class="visualization-header">
+            <h3>Выбор фронта</h3>
+            <select id="frontSelector"></select>
+            <button id="toggleLegend" class="legend-btn">Легенда</button>
+            <button id="closeVisualization" class="close-btn">×</button>
+        </div>
+
+        <div class="visualization-content">
+            <div id="map" style="height: 100%; width: 100%; border-radius: 8px;"></div>
+
+            <div id="map-legend" class="map-legend">
+                <h4>Легенда</h4>
+
+                <div class="legend-section">
+                    <strong>Стороны</strong>
+                    <div><span class="legend-color" style="background:#2b2b2b"></span> Ось</div>
+                    <div><span class="legend-color" style="background:#8b0000"></span> СССР</div>
+                    <div><span class="legend-color" style="background:#0080ff"></span> Союзники</div>
+                </div>
+
+                <div class="legend-section">
+                    <strong>Оккупация</strong>
+                    <div><span class="legend-color" style="background:#676767"></span> Оккупировано осью</div>
+                    <div><span class="legend-color" style="background:#fb3535"></span> Оккупировано СССР</div>
+                    <div><span class="legend-color" style="background:#4aa4ff"></span> Оккупировано союзниками</div>
+                </div>
+
+                <div class="legend-section">
+                    <strong>Объекты</strong>
+                    <div><span class="legend-line"></span> Линия фронта</div>
+                    <div><img src="../assets/images/battle.png" class="legend-icon"> Битвы</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="visualization-controls">
+            <div class="timeline-header">
+                <span id="currentDate"></span>
+                <button id="editDateBtn">✎</button>
+            </div>
+
+            <input type="range" id="timeline" min="0" max="100" value="0">
+
+            <div class="timeline-bottom">
+                <button id="prevStep">⏮</button>
+                <button id="playButton">▶</button>
+                <button id="nextStep">⏭</button>
+            </div>
+
+            <select id="speedControl">
+                <option value="1000">0.5x</option>
+                <option value="500" selected>1x</option>
+                <option value="250">2x</option>
+                <option value="100">4x</option>
+            </select>
+        </div>
+
+        <div id="dateModal" class="date-modal">
+            <div class="date-modal-content">
+                <h3>Выбор даты</h3>
+
+                <input type="number" id="inputDay" min="1" max="31" placeholder="День">
+                <input type="number" id="inputMonth" min="1" max="12" placeholder="Месяц">
+                <input type="number" id="inputYear" min="1939" max="1945" placeholder="Год">
+
+                <div class="modal-buttons">
+                    <button id="applyDate">Применить</button>
+                    <button id="cancelDate">Отмена</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</header>
+
+<section id="warBanner" class="hat-container">
+    <div class="war-meta">
+        <h1 id="warName">Название войны</h1>
+        <p id="warDescription"></p>
+        <p><strong>Период:</strong> <span id="warYears"></span></p>
+    </div>
+</section>
+
+<main class="war">
+
+    <section id="0" class="first-container">
+        <h2>Предпосылки</h2>
+    </section>
+
+    <section id="6" class="last-container">
+        <h2>Исходы</h2>
+    </section>
+
+    <section id="7" class="country-container">
+        <h2>Участники</h2>
+        <div class="sides-wrapper"></div>
+    </section>
+
+</main>
+
+<footer>
+
+    <p>Echoes of War © 2025</p>
+
+</footer>
+</html>

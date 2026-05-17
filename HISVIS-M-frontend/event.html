@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
+    <title id="pageTitle">Событие</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/event.css">
+    <script type="module" src="js/event.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<header>
+    
+    <nav class="navbar">
+        <button onclick="location.href='index.html'" class="tabs-button">← На главную</button>
+
+        <div class="nav-container">
+            <ul class="nav-menu"></ul>
+        </div>
+
+        <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="search" placeholder="Поиск">
+            <ul id="suggestions" class="suggestions"></ul>
+        </div>
+    </nav>
+
+</header>
+
+<main class="event">
+
+    <section class="hat-container">
+        <div class="event-info">
+            <h1 id="eventName">Название события</h1>
+            <p id="eventDescription"></p>
+            <p><strong>Период:</strong> <span id="eventYears"></span></p>
+        </div>
+
+        <div id="eventBanner" class="event-banner"></div>
+    </section>
+
+    <section id="6" class="last-container">
+        <h2>Исходы</h2>
+    </section>
+
+    <section id="7" class="army-container">
+        <h2>Участники</h2>
+        <div class="sides-wrapper"></div>
+    </section>
+
+</main>
+
+<footer>
+
+    <p>Echoes of War © 2025</p>
+
+</footer>
+</html>

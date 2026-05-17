@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
+    <title id="pageTitle">Личность</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/person.css">
+    <script type="module" src="js/person.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<header>
+
+    <nav class="navbar">
+        <button onclick="location.href='index.html'" class="tabs-button">← На главную</button>
+
+        <div class="nav-container">
+            <ul class="nav-menu"></ul>
+        </div>
+
+        <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="search" placeholder="Поиск">
+            <ul id="suggestions" class="suggestions"></ul>
+        </div>
+    </nav>
+
+</header>
+
+<main class="person">
+
+    <div class="mainer-container">
+        <h1 id="personName">Название личности</h1>
+
+        <div class="person-banner">
+            <img src="" alt="Изображение личности">
+        </div>
+
+        <div class="person-meta">
+            <p id="personBiography"></p>
+            <p><strong>Годы жизни:</strong> <span id="personYears"></span></p>
+            <p><strong>Роль в государстве:</strong> <span id="personRole"></span></p>
+        </div>
+    </div>
+    
+</main>
+
+<footer>
+
+    <p>Echoes of War © 2025</p>
+
+</footer>
+
+</html>

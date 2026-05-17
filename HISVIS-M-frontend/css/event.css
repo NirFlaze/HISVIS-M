@@ -1,0 +1,146 @@
+.event {
+  padding: 40px 80px;
+  color: #fff;
+  background: linear-gradient(150deg, #1f2a30, #3c5a60);
+}
+.hat-container {
+  position: relative;
+  height: 650px;
+  background: rgba(255,255,255,0.05);
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.event-banner {
+  position: absolute;
+  right: 70px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 65%;
+  height: 90%;
+  object-fit: cover;
+  border-radius: 12px;
+  filter: brightness(0.75);
+  z-index: 1;
+}
+.event-info {
+  position: relative;
+  z-index: 2;
+  max-width: 475px;
+  background: rgba(25, 50, 50, 0.75);
+  backdrop-filter: blur(4px);
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  color: #fff;
+}
+.event-info h1 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+.event-info p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+
+.container-odd h2 {
+  font-size: 35px;
+}
+.container-odd {
+  margin-top: 30px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 10px;
+}
+.container-even h2 {
+  font-size: 35px;
+}
+.container-even {
+  margin-top: 30px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 10px;
+}
+.last-container {
+  margin-top: 30px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 10px;
+}
+.last-container h2 {
+  font-size: 35px;
+}
+.last-container h1 {
+  font-size: x-large;
+}
+
+
+.army-container {
+  margin-top: 30px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 10px;
+}
+.army-container h2 {
+  text-align: center;
+  font-size: 35px;
+}
+.sides-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.side-block {
+  flex: 1;
+  min-width: 250px;
+  background: rgba(255,255,255,0.07);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+.side-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 8px;
+}
+.armies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.army-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.05);
+  padding: 8px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+.army-item:hover {
+  background: rgba(255,255,255,0.12);
+}
+.army-flag {
+  width: 40px;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.4);
+}
+.army-item p {
+  margin: 0;
+  color: #fff;
+  font-weight: 500;
+}
+
+
+footer {
+  padding: 20px;
+}

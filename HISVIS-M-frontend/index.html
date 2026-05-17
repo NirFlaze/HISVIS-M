@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
+    <title>Echoes of War</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<header>
+
+    <nav class="navbar">
+        <ul class="tabs-container">
+            <li class="dropdown">
+                <button  class="tabs-button" id="navToggle" aria-haspopup="true" aria-expanded="false">Навигация ▾</button>
+
+                <div class="tabs-content" id="megaMenu" role="menu" aria-hidden="true">
+                    <div class="menu-columns">
+
+                        <div class="menu-column">
+                            <button class="menu-button" id="warsToggle" aria-haspopup="true" aria-expanded="false">Войны ⚔️</button>
+                            <ul class="menu-list" id="warsList" role="menu" aria-hidden="true">
+                            </ul>
+                        </div>
+
+                        <div class="menu-column">
+                            <button class="menu-button" id="eventsToggle" aria-haspopup="true" aria-expanded="false">События ⏳</button>
+                            <ul class="menu-list" id="eventsList" role="menu" aria-hidden="true"></ul>
+                        </div>
+
+                        <div class="menu-column">
+                            <button class="menu-button" id="techToggle" aria-haspopup="true" aria-expanded="false">Технологии ⚙️</button>
+                            <ul class="menu-list" id="techList" role="menu" aria-hidden="true"></ul>
+                        </div>
+
+                        <div class="menu-column">
+                            <button class="menu-button" id="personsToggle" aria-haspopup="true" aria-expanded="false">Личности 👥</button>
+                            <ul class="menu-list" id="personsList" role="menu" aria-hidden="true"></ul>
+                        </div>
+
+                    </div>
+                </div>
+            </li>
+        </ul>
+
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="#1">Войны</a></li>
+                <li><a href="#2">События</a></li>
+                <li><a href="#3">Технологии</a></li>
+                <li><a href="#4">Личности</a></li>
+                <li><a href="#5">Цитаты</a></li>
+            </ul>
+        </div>
+
+        <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="search" placeholder="Поиск">
+            <ul id="suggestions" class="suggestions"></ul>
+        </div>
+    </nav>
+
+</header>
+
+<main>
+
+    <div class="main-container">
+        <div class="logo-section">
+            <img src="assets/images/favicon.png" class="site-logo">
+            <h1>Echoes of War</h1>
+        </div>
+        <p>
+            Добро пожаловать в <strong>Echoes of War</strong> — проект, объединяющий историю, технологии и личности через призму крупнейших войн человечества.
+            Здесь война представлена не просто как набор дат и фактов, а как живое полотно, где решения, открытия и судьбы переплетаются, формируя современный мир.
+        </p>
+    </div>
+
+    <div class="transition transition-main-1"></div>
+
+    <section id="1" class="container-1">
+        <div class="image-left-1">
+            <img src="assets/images/scale_1200.png">
+        </div> 
+
+        <div class="main-text-1">
+            <h2>Войны</h2>
+            <p>
+                В этом разделе собраны ключевые войны, определившие эпохи — от мировых конфликтов до региональных столкновений.
+                <br>Каждая война сопровождается интерактивными картами, хронологией сражений и визуализацией масштабов противостояний.
+                <br>Изучая их, вы сможете увидеть, как геополитические амбиции и технологические новшества меняли ход истории.
+            </p>
+        </div>
+
+        <div class="image-right-1">
+            <img src="assets/images/scale_1200 (1).png">
+        </div>
+    </section>
+
+    <div class="transition transition-1-2"></div>
+
+    <section id="2" class="container-2">
+        <div class="image-left-2">
+            <img src="assets/images/i.webp">
+        </div> 
+
+        <div class="main-text-2">
+            <h2>События</h2>
+            <p>
+                История войн состоит из поворотных моментов — сражений, дипломатических решений и случайностей, изменивших судьбы миллионов.
+                <br>Здесь представлены те самые события, где одна битва могла решить исход целого конфликта, а одно решение — изменить баланс сил на континентах.
+                Погрузитесь в контекст и ощутите дыхание эпохи.
+            </p>
+        </div>
+
+        <div class="image-right-2">
+            <img src="assets/images/1028652314_0_0_2585_1939_1920x0_80_0_0_08c23ae8274b1bba9ddd26ee3a4e701a.jpg">
+        </div>
+    </section>
+
+    <div class="transition transition-2-3"></div>
+
+    <section id="3" class="container-3">
+        <div class="image-left-3">
+            <img src="assets/images/Kuybyshev_destroyed_by_Uranbombe.jpg">
+        </div> 
+
+        <div class="main-text-3">
+            <h2>Технологии</h2>
+            <p>
+                Войны всегда были двигателем прогресса — от первых танков и радиосвязи до радаров и атомных исследований.
+                <br>В этом разделе вы узнаете, какие технологии рождались на полях сражений и как они позже изменили гражданскую науку, промышленность и повседневную жизнь.
+                Технологический прогресс — одно из самых противоречивых наследий войн.
+            </p>
+        </div>
+
+        <div class="image-right-3">
+            <img src="assets/images/battery_soviet.jpg">
+        </div>
+    </section>
+
+    <div class="transition transition-3-4"></div>
+
+    <section id="4" class="container-4">
+        <div class="image-left-4">
+            <img src="assets/images/175886458.gif">
+        </div> 
+
+        <div class="main-text-4">
+            <h2>Личности</h2>
+            <p>
+                За каждой войной стоят люди — полководцы, инженеры, дипломаты и простые солдаты.
+                <br>Этот раздел раскрывает их истории: решительность, ошибки, судьбы и характеры.
+                <br>Ведь именно человеческий фактор, а не только стратегия или техника, определял исход событий.
+                <br>Здесь оживают те, кто творил историю и стал её символом.
+            </p>
+        </div>
+
+        <div class="image-right-4">
+            <img src="assets/images/hitler_oret.gif">
+        </div>
+    </section>
+
+</main>
+
+<footer>
+
+    <section id="5" class="container-5">
+        <div class="quote-slider reveal">
+
+            <div class="quote active">
+                <p>«Война. Война никогда не меняется.»</p>
+                <cite>— Fallout</cite>
+            </div>
+
+            <div class="quote">
+                <p>«Война будет повторяться до тех пор, пока вопрос о ней будет решаться не теми, кто умирает на полях сражений.»</p>
+                <cite>— Анри Барбюс</cite>
+            </div>
+
+            <div class="quote">
+                <p>«Война — это когда за интересы других гибнут совершенно безвинные люди.»</p>
+                <cite>— Уинстон Черчилль</cite>
+            </div>
+
+        </div>
+    </section>
+
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</html>
